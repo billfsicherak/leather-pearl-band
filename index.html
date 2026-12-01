@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leather Pearl | Classic Rock Band | Buffalo, NY</title>
+  <meta name="description" content="Leather Pearl is a classic rock band serving the Buffalo, NY metro — bars, weddings, private events, and festivals within 75 miles. Book now.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #110d0b;
+      --bg-2: #1a1410;
+      --leather: #4a2e1e;
+      --leather-deep: #2a1a12;
+      --pearl: #f4ead8;
+      --pearl-dim: #cbbba3;
+      --gold: #d4b06a;
+      --gold-deep: #b8903e;
+      --line: rgba(212, 176, 106, 0.28);
+      --ok: #1a1410;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Libre Baskerville", Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--pearl);
+      line-height: 1.65;
+      min-height: 100vh;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(74, 46, 30, 0.55), transparent 55%),
+        repeating-linear-gradient(135deg, rgba(255,255,255,0.015) 0 1px, transparent 1px 7px);
+    }
+    a { color: var(--gold); }
+    a:focus-visible, .btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(10px);
+      background: rgba(17, 13, 11, 0.88);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding: 0.75rem 0;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 0.75rem;
+      text-decoration: none; color: var(--pearl);
+    }
+    .mark {
+      width: 42px; height: 42px; border-radius: 50%;
+      border: 1px solid var(--gold);
+      display: grid; place-items: center;
+      font-family: Oswald, Impact, sans-serif;
+      font-weight: 700; letter-spacing: 0.04em;
+      color: var(--gold); font-size: 0.95rem;
+      background: var(--leather-deep);
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: Oswald, Impact, sans-serif;
+      font-weight: 600; letter-spacing: 0.16em;
+      font-size: 0.92rem; text-transform: uppercase;
+    }
+    .nav-links { display: flex; gap: 1.1rem; align-items: center; }
+    .nav-links a:not(.btn) {
+      color: var(--pearl-dim); text-decoration: none;
+      font-family: Oswald, sans-serif; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 0.78rem;
+    }
+    .nav-links a:not(.btn):hover { color: var(--pearl); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: linear-gradient(180deg, #e0c07a, var(--gold-deep));
+      color: var(--ok); text-decoration: none;
+      font-family: Oswald, Impact, sans-serif;
+      font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+      padding: 0.75rem 1.25rem; border-radius: 2px;
+      border: 0; cursor: pointer; box-shadow: 0 8px 24px rgba(184, 144, 62, 0.22);
+    }
+    .btn:hover { filter: brightness(1.06); }
+    .btn-lg { padding: 0.95rem 1.6rem; font-size: 1.05rem; }
+    .btn-ghost {
+      background: transparent; color: var(--gold);
+      border: 1px solid var(--gold); box-shadow: none;
+    }
+    .btn-ghost:hover { background: rgba(212, 176, 106, 0.08); filter: none; }
+    .hero {
+      padding: 3.25rem 0 3rem;
+      text-align: center;
+    }
+    .kicker {
+      font-family: Oswald, sans-serif; letter-spacing: 0.28em;
+      text-transform: uppercase; color: var(--gold);
+      font-size: 0.78rem; margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: Oswald, Impact, sans-serif;
+      font-weight: 700; line-height: 0.88;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      font-size: clamp(3.2rem, 12vw, 7.2rem);
+    }
+    h1 span { display: block; }
+    .logo-note {
+      margin: 1.15rem auto 0; max-width: 28rem;
+      font-size: 0.78rem; color: var(--pearl-dim); font-style: italic;
+    }
+    .hero-rule {
+      width: 72px; height: 1px; background: var(--gold);
+      margin: 1.4rem auto;
+    }
+    .hero p.lead {
+      max-width: 38rem; margin: 0 auto 1.75rem;
+      color: var(--pearl-dim); font-size: 1.05rem;
+    }
+    .hero-actions { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+    section { padding: 3rem 0; }
+    h2 {
+      font-family: Oswald, Impact, sans-serif;
+      text-transform: uppercase; letter-spacing: 0.16em;
+      font-size: clamp(1.4rem, 3vw, 1.9rem);
+      margin-bottom: 1.1rem;
+    }
+    .split {
+      display: grid; gap: 2rem;
+      grid-template-columns: 1fr;
+    }
+    .panel {
+      background: linear-gradient(180deg, rgba(42, 26, 18, 0.55), rgba(17, 13, 11, 0.4));
+      border: 1px solid var(--line);
+      padding: 1.5rem;
+    }
+    .bio p + p { margin-top: 1rem; }
+    .source {
+      margin-top: 1rem; font-size: 0.82rem; color: var(--pearl-dim); font-style: italic;
+    }
+    .themes, .events, .towns {
+      display: grid; gap: 0.85rem;
+      grid-template-columns: 1fr;
+      list-style: none;
+    }
+    .themes li, .events li {
+      border: 1px solid var(--line);
+      padding: 1rem 1.1rem;
+      background: var(--bg-2);
+    }
+    .themes li strong, .events li strong {
+      display: block;
+      font-family: Oswald, sans-serif;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      font-size: 0.95rem; font-weight: 600; color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+    .towns {
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem 1rem;
+      color: var(--pearl-dim);
+    }
+    .towns li { list-style: disc; margin-left: 1.1rem; }
+    .media-grid {
+      display: grid; gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+    figure.ph {
+      margin: 0; border: 1px dashed rgba(212, 176, 106, 0.45);
+      background: var(--leather-deep);
+      min-height: 200px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center; padding: 1.25rem;
+      color: var(--pearl-dim);
+    }
+    figure.ph svg { width: 72px; height: 72px; margin-bottom: 0.75rem; stroke: var(--gold); fill: none; }
+    figcaption {
+      font-family: Oswald, sans-serif; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 0.72rem; color: var(--gold);
+    }
+    .ph p { font-size: 0.85rem; font-style: italic; margin-top: 0.35rem; max-width: 16rem; }
+    .book {
+      text-align: center;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(74, 46, 30, 0.35), transparent);
+    }
+    .book p { max-width: 36rem; margin: 0 auto 1.4rem; color: var(--pearl-dim); }
+    .email {
+      display: inline-block; margin-top: 0.85rem;
+      font-family: Oswald, sans-serif; letter-spacing: 0.06em;
+      color: var(--pearl); text-decoration: none; font-size: 1.05rem;
+    }
+    .email:hover { color: var(--gold); }
+    .fb-placeholder {
+      margin-top: 1.75rem; padding: 1rem 1.1rem;
+      border: 1px dashed rgba(212, 176, 106, 0.5);
+      background: rgba(0,0,0,0.2);
+      color: var(--pearl-dim); font-size: 0.92rem;
+    }
+    .fb-placeholder strong {
+      display: block; color: var(--gold);
+      font-family: Oswald, sans-serif; letter-spacing: 0.12em;
+      text-transform: uppercase; font-size: 0.78rem; margin-bottom: 0.35rem;
+    }
+    footer {
+      padding: 2rem 0 6.5rem;
+      color: var(--pearl-dim); font-size: 0.85rem; text-align: center;
+    }
+    .mobile-cta {
+      display: none;
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+      padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom));
+      background: rgba(17, 13, 11, 0.94);
+      border-top: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+    .mobile-cta .btn { width: 100%; }
+    @media (max-width: 720px) {
+      .nav-links a:not(.btn) { display: none; }
+      .mobile-cta { display: block; }
+    }
+    @media (min-width: 721px) {
+      .split { grid-template-columns: 1.1fr 0.9fr; align-items: start; }
+      .themes { grid-template-columns: 1fr 1fr; }
+      .events { grid-template-columns: 1fr 1fr; }
+      .media-grid { grid-template-columns: repeat(3, 1fr); }
+      .towns { grid-template-columns: 1fr 1fr; }
+      footer { padding-bottom: 2.5rem; }
+    }
+    @media (min-width: 900px) {
+      .themes { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">LP</span>
+        <span class="brand-name">Leather Pearl</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#music">The Music</a>
+        <a href="#bookings">Service Area</a>
+        <a href="#media">Media</a>
+        <a class="btn" href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">Classic Rock &middot; Buffalo, NY</p>
+        <h1><span>Leather</span><span>Pearl</span></h1>
+        <div class="hero-rule" aria-hidden="true"></div>
+        <p class="logo-note">Logo placeholder — typographic mark until an official band logo is supplied.</p>
+        <p class="lead">A classic rock band for bars, weddings, private events, and festivals across the Buffalo metro and towns within 75 miles.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lg" href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">Book Now</a>
+          <a class="btn btn-ghost btn-lg" href="#bookings">Service area</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap split">
+        <div class="bio">
+          <h2>The Band</h2>
+          <p>Leather Pearl is a classic rock band based in the Buffalo, New York area. The group is available for live bookings throughout the metro — including West Seneca, Amherst, Cheektowaga, East Aurora — and surrounding towns within 75 miles.</p>
+          <p>A publicly listed appearance: Leather Pearl was named as live music, alongside Clock Out Friday, at WEBR Radio’s Father’s Day event at McKinley Mall in Hamburg, NY, on June 15, 2024. The community event benefited the Kidney Foundation of Western New York.</p>
+          <p class="source">Source: Artvoice and Niagara Falls Reporter coverage, June 10, 2024. Member names, reviews, and additional credits will be added when they can be confirmed from official or public materials.</p>
+        </div>
+        <aside class="panel" id="bookings">
+          <h2>Where we play</h2>
+          <p style="margin-bottom:1rem;color:var(--pearl-dim)">Buffalo, NY metro and a 75-mile radius, including:</p>
+          <ul class="towns">
+            <li>Buffalo</li>
+            <li>West Seneca</li>
+            <li>Amherst</li>
+            <li>Cheektowaga</li>
+            <li>East Aurora</li>
+            <li>Hamburg</li>
+            <li>Surrounding towns within 75 miles</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="music">
+      <div class="wrap">
+        <h2>Setlist themes</h2>
+        <p style="margin-bottom:1.25rem;color:var(--pearl-dim);max-width:40rem">Program built around classic rock eras and styles. Specific song titles will be listed here once a set list is confirmed.</p>
+        <ul class="themes">
+          <li><strong>’70s arena rock</strong> Big-stage guitar rock and radio-era classics.</li>
+          <li><strong>’80s rock anthems</strong> High-energy hooks built for a packed floor.</li>
+          <li><strong>Classic rock radio</strong> Familiar staples venues and wedding guests know by heart.</li>
+          <li><strong>Bar-band night</strong> A set paced for rooms that want people on their feet.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>Book us for</h2>
+        <ul class="events">
+          <li><strong>Bar gigs</strong> Weekend and weeknight live music for clubs and taverns.</li>
+          <li><strong>Weddings</strong> Cocktail hour, dinner, and dance-floor sets.</li>
+          <li><strong>Private events</strong> Parties, corporate gatherings, and celebrations.</li>
+          <li><strong>Festivals</strong> Outdoor stages and community events.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="media">
+      <div class="wrap">
+        <h2>Media / Photos</h2>
+        <p style="margin-bottom:1.25rem;color:var(--pearl-dim);max-width:42rem">No official band photos or logo could be verified from public sources at the time this page was built. The frames below are placeholders and should be replaced with approved images.</p>
+        <div class="media-grid">
+          <figure class="ph">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="22" width="48" height="28" stroke-width="1.5"/><circle cx="32" cy="36" r="8" stroke-width="1.5"/><path d="M20 22 V16 H44 V22" stroke-width="1.5"/></svg>
+            <figcaption>Photo placeholder</figcaption>
+            <p>Live-stage photo to come</p>
+          </figure>
+          <figure class="ph">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="18" stroke-width="1.5"/><circle cx="32" cy="32" r="6" stroke-width="1.5"/><path d="M32 8 V14 M32 50 V56 M8 32 H14 M50 32 H56" stroke-width="1.5"/></svg>
+            <figcaption>Photo placeholder</figcaption>
+            <p>Band portrait to come</p>
+          </figure>
+          <figure class="ph">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 46 L22 18 H42 L54 46 Z" stroke-width="1.5"/><rect x="26" y="28" width="12" height="18" stroke-width="1.5"/></svg>
+            <figcaption>Photo placeholder</figcaption>
+            <p>Promo or logo art to come</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="book" id="book">
+      <div class="wrap">
+        <h2>Book Leather Pearl</h2>
+        <p>Planning a bar night, wedding, private event, or festival in the Buffalo area? Send a booking inquiry and include your date, venue, and event type.</p>
+        <a class="btn btn-lg" href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">Book Now</a>
+        <br>
+        <a class="email" href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">buffalorocker@hotmail.com</a>
+        <div class="fb-placeholder">
+          <strong>Facebook page — placeholder</strong>
+          An official Leather Pearl Facebook URL could not be independently verified from public search. This link will be added once the correct page is confirmed. Do not treat a guessed handle as the band’s page.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Leather Pearl &middot; Classic Rock &middot; Buffalo, NY metro</p>
+      <p>Booking: <a href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">buffalorocker@hotmail.com</a></p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta">
+    <a class="btn" href="mailto:buffalorocker@hotmail.com?subject=Leather%20Pearl%20Booking%20Inquiry">Book Now</a>
+  </div>
+</body>
+</html>
